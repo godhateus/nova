@@ -1,0 +1,5 @@
+.section { margin-top:32px; display:flex; flex-direction:column; gap:16px; align-items:flex-start; width:100%; }
+.section-title{ font-size:20px; font-weight:700; color:$text; }
+.section-text{ font-size:14px; color:$text; }
+
+@include respond(sm){ .section-title{ font-size:22px; } .section-text{ font-size:16px; } }

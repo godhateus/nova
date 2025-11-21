@@ -1,0 +1,81 @@
+.dishes-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.dishes-header {
+  padding: 6px 16px;
+  max-width: 960px;
+}
+
+.dishes-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: $text;
+  margin-top: 12px;
+}
+
+.dishes-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  margin: 16px;
+}
+
+.dish-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+  width: 100%;
+  margin-bottom: 12px;
+  transition: transform .3s;
+  
+  &:hover {
+    transform: translateY(-2px);
+  }
+}
+
+.dish-image {
+  width: 100%;
+  max-width: 300px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.dish-name {
+  font-size: 14px;
+  font-weight: 500;
+  color: $text;
+}
+
+.dish-description {
+  font-size: 12px;
+  color: $muted;
+}
+
+@include respond(sm) {
+  .dishes-grid {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+  
+  .dish-card {
+    width: calc(50% - 8px);
+  }
+}
+
+@include respond(md) {
+  .dish-card {
+    width: calc(33.333% - 12px);
+  }
+  
+  .dish-name {
+    font-size: 16px;
+  }
+}

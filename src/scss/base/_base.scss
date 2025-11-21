@@ -1,0 +1,26 @@
+* { box-sizing: border-box; margin:0; padding:0; }
+html, body { height: 100%; }
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: $font-stack;
+  background-color: $bg;
+  color: $text;
+  line-height: 1.6;
+}
+
+img { max-width: 100%; display:block; }
+button { border:0; cursor: pointer; font-family: inherit; }
+
+.main-container { 
+  display:flex; flex-direction: column; gap:36px; align-items:center; width:100%; background-color:$bg; 
+}
+
+.content-wrapper { 
+  width:100%; max-width:960px; margin:0 auto; padding:0 $container-padding; 
+}
+
+.container { max-width:$max-width; margin:0 auto; padding:0 $container-padding; }

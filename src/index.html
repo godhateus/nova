@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/main.css">
+  <title>Ресторан Нова | Москва</title>
+</head>
+<body>
+  <div class="main-container">
+    @@include('./html/_header.html', { "activePage": "index" })
+    
+    <main class="content-wrapper">
+      @@include('./html/_hero.html')
+      @@include('./html/_about.html')
+      @@include('./html/_features.html')
+      @@include('./html/_menu.html')
+      @@include('./html/_reviews.html')
+      @@include('./html/_cta.html')
+      @@include('./html/_contacts.html')
+    </main>
+    
+    @@include('./html/_footer.html')
+  </div>
+  
+  @@include('./html/_booking-modal.html')
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>

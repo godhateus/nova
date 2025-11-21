@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакты | Ресторан Нова | Москва</title>
+  <link rel="stylesheet" href="css/contacts.css">
+</head>
+<body>
+  <div class="main-container">
+    @@include('./html/_header.html', { "activePage": "contacts" })
+  
+    <section class="content-section">
+      <div class="content-wrapper">
+        <div class="page-header">
+          <h1 class="page-title">Контакты</h1>
+          <p class="page-description">Мы всегда рады вашим вопросам и предложениям. Свяжитесь с нами любым удобным способом.</p>
+        </div>
+        
+        @@include('./html/_contacts-form.html')
+      </div>
+    </section>
+    
+    @@include('./html/_footer.html')
+  </div>
+  @@include('./html/_booking-modal.html')
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>
