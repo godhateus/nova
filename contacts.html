@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакты | Ресторан Нова | Москва</title>
+  <link rel="stylesheet" href="css/contacts.css">
+</head>
+<body>
+  <div class="main-container">
+    <header class="header">
+  <div class="header-container">
+    <a href="index.html" class="header-logo-link">
+      <img src="assets/images/img_header_logo.png" alt="Нова логотип" class="header-logo"/>
+    </a>
+
+    <input type="checkbox" id="menu-toggle" class="menu-checkbox">
+    <label for="menu-toggle" class="hamburger" aria-label="Открыть меню">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
+    
+    <nav class="header-nav" role="navigation">
+      <a href="menu.html" class="header-menu-item" role="menuitem">Меню</a>
+      <a href="about.html" class="header-menu-item" role="menuitem">О нас</a>
+      <a href="contacts.html" class="header-menu-item" role="menuitem">Контакты</a>
+    </nav>
+    
+    <div class="header-actions">
+      <a href="#bookingModal" class="header-button">Оформить бронирование</a>
+      <img src="assets/images/img_depth_5_frame_1.svg" alt="Ссылка" class="header-link"/>
+    </div>
+  </div>
+</header>
+  
+    <section class="content-section">
+      <div class="content-wrapper">
+        <div class="page-header">
+          <h1 class="page-title">Контакты</h1>
+          <p class="page-description">Мы всегда рады вашим вопросам и предложениям. Свяжитесь с нами любым удобным способом.</p>
+        </div>
+        
+        <form class="contact-form" id="contactForm">
+  <input type="text" class="form-input" placeholder="Ваше имя" required>
+  <input type="email" class="form-input" placeholder="Ваша электронная почта" required>
+  <textarea class="form-textarea" placeholder="Введите сообщение" required></textarea>
+  <button type="submit" class="submit-btn">Отправить</button>
+</form>
+
+<div class="map-container">
+  <iframe
+    class="map-iframe"
+    src="https://www.openstreetmap.org/export/embed.html?bbox=37.5407,55.7558,37.5427,55.7578&layer=mapnik"
+    title="Карта расположения ресторана Нова"
+    allowfullscreen
+    loading="lazy">
+  </iframe>
+</div>
+
+<div class="contact-info">
+  <div class="info-section">
+    <h2 class="info-title">Наш юридический адрес</h2>
+    <p class="info-text">Адрес: Москва, ул. Новаторов, 10</p>
+  </div>
+  
+  <div class="info-section">
+    <h2 class="info-title">Контактный телефон</h2>
+    <p class="info-text">+7 (495) 123-45-67</p>
+  </div>
+</div>
+      </div>
+    </section>
+    
+    <footer class="footer">
+  <div class="footer-content">
+    <nav class="footer-nav" role="navigation">
+      <a href="index.html" class="footer-link">Меню</a>
+      <a href="about.html" class="footer-link">О нас</a>
+      <a href="contacts.html" class="footer-link">Контакты</a>
+    </nav>
+
+    <div class="footer-social">
+      <img src="assets/images/img_max_messenger_sign_logo.svg" alt="Мессенджер" class="social-icon"/>
+      <img src="assets/images/img_vk_svgrepo_com_1.svg" alt="ВКонтакте" class="social-icon"/>
+    </div>
+
+    <p class="footer-copyright">© 2025 нова. Все права защищены.</p>
+  </div>
+</footer>
+  </div>
+  <div class="modal-wrapper" id="bookingModal">
+  <div class="modal-content">
+    <a href="#" class="modal-close">&times;</a>
+    
+    <div class="modal-header">
+      <img src="assets/images/img_header_logo.png" alt="Нова" class="modal-logo">
+      <h2 class="modal-title">Зарезервируйте свой столик</h2>
+    </div>
+    <form class="booking-form" autocomplete="off">
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label">Выберите дату</label>
+          <input type="date" class="form-input" required>
+        </div>
+        
+        <div class="form-group">
+          <label class="form-label">Выберите время</label>
+          <select class="form-select" required>
+            <option value="">Выберите время</option>
+            <option value="18:00">18:00</option>
+            <option value="19:00">19:00</option>
+            <option value="20:00">20:00</option>
+            <option value="21:00">21:00</option>
+            <option value="22:00">22:00</option>
+          </select>
+        </div>
+      </div>
+      
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label">Количество гостей</label>
+          <select class="form-select" required>
+            <option value="">Выберите количество</option>
+            <option value="1">1 гость</option>
+            <option value="2">2 гостя</option>
+            <option value="3">3 гостя</option>
+            <option value="4">4 гостя</option>
+            <option value="5">5+ гостей</option>
+          </select>
+        </div>
+        
+        <div class="form-group">
+          <label class="form-label">Ваш телефон</label>
+          <input type="tel" class="form-input" placeholder="+7 (___) ___-__-__" required>
+        </div>
+      </div>
+      
+      <a href="#" class="submit-btn">Забронировать столик</a>
+    </form>
+  </div>
+</div>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>
